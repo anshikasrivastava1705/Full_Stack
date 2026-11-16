@@ -73,3 +73,27 @@ function totalPrice(products) {
 console.log(totalPrice(products));
 
 //-----------------------------------------------------
+
+function MaxValue(arr) {
+    if (Array.isArray(arr)==false){
+        console.log("Not an array")
+        return;
+    };
+    if (arr.length==0) {
+        console.log("Empty array");
+        return;
+    };
+    const len = arr.length;
+    let i = 0;
+    let max = arr[0];
+    while (i < len) {
+        if (arr[i] > max) {
+            max = arr[i]
+        }
+        i++;
+    }
+    return max;
+};
+console.log(MaxValue([1,2,3,4]));
+
+//-----------------------------------------------------
