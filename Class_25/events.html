@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Web App - 1 </title>
+    <link rel="stylesheet" href='./events.css'>
+</head>
+
+<body>
+    <div class="container">
+        <div id="input">
+            <div>
+                <label>Name</label>
+                <input onkeyup="handleInput(event)">
+            </div>
+            <div>
+                <label>Roll Number</label>
+                <input onkeyup="roll(event)">
+            </div>
+            <div>
+                <label>Batch</label>
+                <select>
+                    <option>Hinton</option>
+                    <option>Bengio</option>
+                    <option>Lecun</option>
+                </select>
+            </div>
+        </div>
+        <div id="output">
+            <img height="100"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1a87AXvPKKu16P1lg-M-m7WVFNJwxmHQ22QEZw5_r6CqLI551y9Cr2P-U&s=10">
+            <h3 id = "user-name"> </h3>
+            <h4 id = "roll"> </h4>
+        </div>
+    </div>
+    <script src="./events.js"></script>
+</body>
+
+</html>
